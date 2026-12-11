@@ -20,7 +20,11 @@ A Python-based application featuring IT ticket management, database integration,
 
 ### Certifications
 
-- AWS Certified Cloud Practitioner
+<a href="(https://www.credly.com/badges/b97ad700-a2d0-4327-aea7-e3a7cee04017/public_url)">
+  <img src="aws-cloud-practitioner.png"
+       width="120"
+       alt="AWS Certified Cloud Practitioner">
+</a>
 
 ### Currently Developing
 
