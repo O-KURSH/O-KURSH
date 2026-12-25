@@ -4,7 +4,7 @@ I'm a second-year BSc Information Technology student at Middlesex University in 
 
 ## Featured project
 
-**[Multi-Domain Data Platform](https://github.com/O-KURSH/multi-domain-data-platform)**
+**[IT Operations Dashboard](https://github.com/O-KURSH/it-operations-dashboard)**
 
 I built a Python and Streamlit dashboard for managing IT support tickets and tracking security incidents. It stores records in SQLite and uses the OpenAI API to help triage tickets.
 
