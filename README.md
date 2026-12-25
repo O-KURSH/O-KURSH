@@ -1,12 +1,19 @@
 # Hi, I’m Olt
 
-I’m a second-year BSc Information Technology student at Middlesex University in London, looking for my first **IT support or service desk role**. In my customer service job, I help people use self-service tills and explain what to do when something goes wrong.
+I’m a second-year IT student at Middlesex University in London with customer service experience. I’m looking for my first **IT support or service desk role**.
 
 ## [IT Operations Dashboard](https://github.com/O-KURSH/it-operations-dashboard)
 
 I built a dashboard in Python and Streamlit to answer two questions a support team might ask at the start of a shift. How many tickets are still open? Which incidents are most urgent?
 
 [Follow the ticket queue walkthrough](https://github.com/O-KURSH/it-operations-dashboard#walkthrough--review-the-open-ticket-queue) to narrow 150 sample tickets to 26 open cases, then filter by priority. The SQLite database is included, so you can explore the queue without an API key.
+
+## Technical skills
+
+- **Operating systems** — Windows, Linux
+- **Programming and scripting** — Python, Bash
+- **Databases** — SQL, MongoDB
+- **Cloud and version control** — AWS, Git
 
 ## Other project work
 
